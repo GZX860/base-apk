@@ -8,11 +8,11 @@
 
 五源聚合 · 免费在线试听 · 一键下载到本地
 
-[![Version](https://img.shields.io/badge/version-7.4.0-ff5c8a)](https://github.com/GZX860/base-apk/releases)
+[![Version](https://img.shields.io/badge/version-7.4.0-ff5c8a)](https://github.com/GZX860/base-apk)
 [![Platform](https://img.shields.io/badge/platform-Android-3ddc84)](https://www.android.com/)
-[![License](https://img.shields.io/badge/license-MIT-blue)](LICENSE)
+[![APK](https://img.shields.io/badge/APK-0.36%20MB-2ea44f)](https://github.com/GZX860/base-apk/raw/main/base.apk)
 
-[下载安装包](https://github.com/GZX860/base-apk/raw/main/base.apk) · [反馈问题](https://github.com/GZX860/base-apk/issues) · [更新记录](#更新记录)
+[下载安装包](https://github.com/GZX860/base-apk/raw/main/base.apk) · [反馈问题](https://github.com/GZX860/base-apk/issues) · [更新记录](https://github.com/GZX860/base-apk#更新记录)
 
 </div>
 
@@ -51,9 +51,9 @@
 
 👉 **[点击下载 base.apk](https://github.com/GZX860/base-apk/raw/main/base.apk)**（约 0.36 MB）
 
-### 方式二：Release 页面
+### 方式二：从 Releases 下载历史版本
 
-到 [Releases](https://github.com/GZX860/base-apk/releases) 下载对应版本。
+进入 [Releases](https://github.com/GZX860/base-apk/releases) 页面，可以按版本号下载对应安装包（发布新版本时会出现在这里）。
 
 ### 安装步骤
 
